@@ -1,0 +1,35 @@
+name: Compilar app iOS (IPA)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Compilar, testar e criar IPA
+    runs-on: macos-15
+    timeout-minutes: 20
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+    steps:
+      - name: Obter código do projeto
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Mostrar versão do Xcode e SDK
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks
+      - name: Testar o modelo de dados
+        run: bash Tests/run-tests.sh
+      - name: Compilar iOS sem assinatura
+        run: bash scripts/build-ipa.sh
+      - name: Disponibilizar IPA para download
+        uses: actions/upload-artifact@v4
+        with:
+          name: ComprasDeCasa-IPA
+          path: output/ComprasDeCasa.ipa
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

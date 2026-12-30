@@ -1,0 +1,72 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		256C662761A6BDC954691BC4 /* file ComprasDeCasaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComprasDeCasaApp.swift; sourceTree = "<group>";};
+		40C92977F7CD14BF7A5821B5 /* build ComprasDeCasaApp.swift */ = {isa = PBXBuildFile; fileRef = 256C662761A6BDC954691BC4;};
+		69C8FC050D89D0940069D69C /* file Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>";};
+		E6ACFAEC2E6A667B9233A166 /* build Models.swift */ = {isa = PBXBuildFile; fileRef = 69C8FC050D89D0940069D69C;};
+		9B1C1D74330DC931055D63C1 /* file LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStore.swift; sourceTree = "<group>";};
+		2E2646E1D79C707DA96273C9 /* build LocalStore.swift */ = {isa = PBXBuildFile; fileRef = 9B1C1D74330DC931055D63C1;};
+		8A3865C8D46D054EF34995DC /* file ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>";};
+		0228B1AEBC16D3A29AA9EE5F /* build ContentView.swift */ = {isa = PBXBuildFile; fileRef = 8A3865C8D46D054EF34995DC;};
+		03745730E9EB980D5D1325D1 /* file EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>";};
+		E30D736740F8DFDED19B7E65 /* build EditorView.swift */ = {isa = PBXBuildFile; fileRef = 03745730E9EB980D5D1325D1;};
+		B789429F7AE80828FEE6A101 /* file Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>";};
+		66CFEA91D6952757E4C93F6C /* build Assets.xcassets */ = {isa = PBXBuildFile; fileRef = B789429F7AE80828FEE6A101;};
+		5B07F1BE68C29DE797F25D2F /* file PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>";};
+		B58FEC3AF4D716C7405712C3 /* build PrivacyInfo.xcprivacy */ = {isa = PBXBuildFile; fileRef = 5B07F1BE68C29DE797F25D2F;};
+		A8792157CB4F27FB949C035F /* product */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ComprasDeCasa.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		4819E6FA1392B376DB8CDC07 /* source group */ = {isa = PBXGroup; children = (
+				256C662761A6BDC954691BC4 /* file ComprasDeCasaApp.swift */,
+				69C8FC050D89D0940069D69C /* file Models.swift */,
+				9B1C1D74330DC931055D63C1 /* file LocalStore.swift */,
+				8A3865C8D46D054EF34995DC /* file ContentView.swift */,
+				03745730E9EB980D5D1325D1 /* file EditorView.swift */,
+				B789429F7AE80828FEE6A101 /* file Assets.xcassets */,
+				5B07F1BE68C29DE797F25D2F /* file PrivacyInfo.xcprivacy */,
+			); path = ComprasDeCasa; sourceTree = "<group>";};
+		0A3E27B8CA818264D75C8D81 /* products */ = {isa = PBXGroup; children = (
+				A8792157CB4F27FB949C035F /* product */,
+			); name = Products; sourceTree = "<group>";};
+		A0282CDBEE91B0AC00351D03 /* main group */ = {isa = PBXGroup; children = (
+				4819E6FA1392B376DB8CDC07 /* source group */,
+				0A3E27B8CA818264D75C8D81 /* products */,
+			); sourceTree = "<group>";};
+		9FA0B90BFF7ED29EF3ADCC84 /* sources phase */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				40C92977F7CD14BF7A5821B5 /* build ComprasDeCasaApp.swift */,
+				E6ACFAEC2E6A667B9233A166 /* build Models.swift */,
+				2E2646E1D79C707DA96273C9 /* build LocalStore.swift */,
+				0228B1AEBC16D3A29AA9EE5F /* build ContentView.swift */,
+				E30D736740F8DFDED19B7E65 /* build EditorView.swift */,
+			); runOnlyForDeploymentPostprocessing = 0;};
+		9E3B0DC89C1A2F623E268099 /* resources phase */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+				66CFEA91D6952757E4C93F6C /* build Assets.xcassets */,
+				B58FEC3AF4D716C7405712C3 /* build PrivacyInfo.xcprivacy */,
+			); runOnlyForDeploymentPostprocessing = 0;};
+		FB731F77555E15D455BEB697 /* frameworks phase */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		34A04005BCAF206EEC990BD9 /* target */ = {isa = PBXNativeTarget; buildConfigurationList = C5DCAFD13A70DB864DE8FD56; buildPhases = (
+				9FA0B90BFF7ED29EF3ADCC84 /* sources phase */,
+				FB731F77555E15D455BEB697 /* frameworks phase */,
+				9E3B0DC89C1A2F623E268099 /* resources phase */,
+			); buildRules = (); dependencies = (); name = ComprasDeCasa; productName = ComprasDeCasa; productReference = A8792157CB4F27FB949C035F; productType = "com.apple.product-type.application";};
+		244210E48437B6556980A702 /* project */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {34A04005BCAF206EEC990BD9 = {CreatedOnToolsVersion = 16.0; ProvisioningStyle = Automatic; }; }; }; buildConfigurationList = 500E4912C3A34C54D50E768E; compatibilityVersion = "Xcode 14.0"; developmentRegion = "pt-PT"; hasScannedForEncodings = 0; knownRegions = ("pt-PT", en, Base); mainGroup = A0282CDBEE91B0AC00351D03; productRefGroup = 0A3E27B8CA818264D75C8D81; projectDirPath = ""; projectRoot = ""; targets = (
+				34A04005BCAF206EEC990BD9 /* target */,
+			);};
+		7607E060366236497909AD63 /* project Debug */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; DEBUG_INFORMATION_FORMAT = dwarf; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");}; name = Debug;};
+		0CC31A010A9EAFED2597BEBC /* project Release */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; VALIDATE_PRODUCT = YES;}; name = Release;};
+		500E4912C3A34C54D50E768E /* project config */ = {isa = XCConfigurationList; buildConfigurations = (
+				7607E060366236497909AD63 /* project Debug */,
+				0CC31A010A9EAFED2597BEBC /* project Release */,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		20D16222A5CB9C5786FEB6B3 /* target Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Compras de Casa"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait; IPHONEOS_DEPLOYMENT_TARGET = 16.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = pt.rui.comprasdecasa.offline; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";}; name = Debug;};
+		A74CFA757CE7CA1700BC6197 /* target Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Compras de Casa"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait; IPHONEOS_DEPLOYMENT_TARGET = 16.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = pt.rui.comprasdecasa.offline; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";}; name = Release;};
+		C5DCAFD13A70DB864DE8FD56 /* target config */ = {isa = XCConfigurationList; buildConfigurations = (
+				20D16222A5CB9C5786FEB6B3 /* target Debug */,
+				A74CFA757CE7CA1700BC6197 /* target Release */,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}
